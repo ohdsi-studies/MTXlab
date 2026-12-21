@@ -27,18 +27,18 @@ runCharacterizationExport <- function(
 
   # Fixed study cohorts
   targetIds <- c(
-    24769, 24770, 24771,
-    24772, 24773, 24774
+    87, 88, 89,
+    90, 91, 92
   )
 
   outcomeIds <- c(
-    24180, 24181, 24190, 24191,
-    24185, 24186, 24187, 24188,
-    24183, 24655, 24656, 24657,
-    24658, 24659
+    10, 11, 12, 13,
+    14, 15, 16, 17,
+    18, 28, 29, 30,
+    31, 32
   )
 
- covariateIds <- c(18778, 24936, 19285, 21288, 21287, 24934, 24935, 24933, 24655, 24656)
+ covariateIds <- c(96, 97, 98, 99, 100, 101, 102, 103, 28, 29, 104, 105, 106, 107, 108)
   
   covariateSettings <- FeatureExtraction::createCovariateSettings(
   useDemographicsGender = TRUE,
