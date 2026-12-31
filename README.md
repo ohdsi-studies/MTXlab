@@ -86,7 +86,7 @@ outputFolder <- "./output/folder/"
 
 #Generate cohorts
 
-generateCohorts(
+MTXlab::generateCohorts(
     connectionDetails = connectionDetails,
     cdmDatabaseSchema = cdmDatabaseSchema,
     cohortDatabaseSchema = workDatabaseSchema,
@@ -124,7 +124,7 @@ openxlsx::write.xlsx(
 
 #Laboratory measurement characteristics
 
-results <- runLabFollowUp(
+results <- MTXlab::runLabFollowUp(
   con = con,
   workDatabaseSchema = workDatabaseSchema,
   cohortTable = cohortTable,
@@ -141,7 +141,7 @@ exportLabResults(
 
 #Baseline characteristics
 
-runCharacterizationExport(
+MTXlab::runCharacterizationExport(
   connectionDetails = connectionDetails,
   cdmDatabaseSchema = cdmDatabaseSchema,
   targetDatabaseSchema = cohortDatabaseSchema,
@@ -156,7 +156,7 @@ runCharacterizationExport(
 
 #Incidence rates
 
-IRAnalyses <- runIncidenceAnalysis(
+IRAnalyses <- MTXlab::runIncidenceAnalysis(
 connectionDetails = connectionDetails,
 cdmDatabaseSchema = cdmDatabaseSchema,
 cohortDatabaseSchema = workDatabaseSchema,
@@ -168,7 +168,7 @@ outputFolder = outputFolder
 
 #Kaplan-Meier plots
 
-KMAnalyses <- runKMAnalysis(
+KMAnalyses <- MTXlab::runKMAnalysis(
     connectionDetails = connectionDetails,
     cdmDatabaseSchema = cdmDatabaseSchema,
     cdmDatabaseName = sourceName,                   
