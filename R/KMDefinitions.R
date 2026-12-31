@@ -37,7 +37,7 @@
       14, 15, 16, 17,
       18
     ),
-    9
+    7
   ),
   laboratoryValue = rep(
     c(
@@ -51,6 +51,6 @@
       "Leucocytes USA (0.5 - 2.0)",
       "Platelets (10 - 100)"
     ),
-    9
+    7
   )
 )
