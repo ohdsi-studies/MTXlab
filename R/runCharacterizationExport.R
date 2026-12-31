@@ -38,7 +38,7 @@ runCharacterizationExport <- function(
     31, 32
   )
 
- covariateIds <- c(96, 97, 98, 99, 100, 101, 102, 103, 28, 29, 104, 105, 106, 107, 108)
+ covariateIds <- c(96, 97, 98, 99, 100, 101, 102, 103, 109, 110, 104, 105, 106, 107, 108)
   
   covariateSettings <- FeatureExtraction::createCovariateSettings(
   useDemographicsGender = TRUE,
